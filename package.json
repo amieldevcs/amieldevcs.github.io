@@ -14,7 +14,8 @@
     "format:check": "prettier --check .",
     "typecheck": "nuxt typecheck",
     "spell": "cspell . --no-progress --gitignore --dot",
-    "check": "npm run lint && npm run format:check && npm run typecheck && npm run spell"
+    "check": "npm run lint && npm run format:check && npm run typecheck && npm run spell",
+    "prepare": "husky"
   },
   "dependencies": {
     "@nuxt/content": "^3.16.1",
@@ -40,5 +41,15 @@
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.4.4"
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "lint-staged": {
+    "*.{ts,vue,mjs}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md,css,yml}": "prettier --write"
   }
 }
