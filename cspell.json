@@ -1,0 +1,15 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": ["amiel", "amieldevcs", "nuxt", "nuxtjs"],
+  "ignorePaths": [
+    ".git",
+    ".nuxt",
+    ".output",
+    ".data",
+    "dist",
+    "node_modules",
+    "package-lock.json",
+    "public"
+  ]
+}

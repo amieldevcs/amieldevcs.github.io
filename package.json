@@ -6,32 +6,39 @@
     "build": "nuxt build",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
-    "preview": "nuxt preview"
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "nuxt typecheck",
+    "spell": "cspell . --no-progress --gitignore --dot",
+    "check": "npm run lint && npm run format:check && npm run typecheck && npm run spell"
   },
   "dependencies": {
-    "@axe-core/playwright": "^4.14.1",
     "@nuxt/content": "^3.16.1",
     "@nuxt/fonts": "^1.2.2",
-    "@nuxt/test-utils": "^4.5.0",
     "@nuxtjs/seo": "^6.2.1",
-    "@playwright/test": "^1.66.1",
-    "@vue/test-utils": "^2.6.0",
-    "better-sqlite3": "^13.2.0",
-    "happy-dom": "^21.0.4",
     "nuxt": "^4.7.1",
-    "vitest": "^5.1.2",
     "vue": "^3.5.43",
     "vue-router": "^5.3.1"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@nuxt/eslint": "^1.17.0",
+    "@nuxt/test-utils": "^4.5.0",
+    "@playwright/test": "^1.66.1",
+    "@vue/test-utils": "^2.6.0",
     "cspell": "^10.7.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
+    "happy-dom": "^21.0.4",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.1",
     "prettier": "^3.10.3",
     "typescript": "^6.0.3",
+    "vitest": "^5.1.2",
     "vue-tsc": "^3.4.4"
   }
 }
