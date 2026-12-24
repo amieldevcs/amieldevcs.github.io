@@ -1,0 +1,13 @@
+// https://nuxt.com/docs/api/configuration/nuxt-config
+export default defineNuxtConfig({
+  modules: [
+    '@nuxt/content',
+  ],
+  devtools: { enabled: true },
+  compatibilityDate: '2026-12-25',
+  content: {
+    experimental: {
+      sqliteConnector: 'native',
+    },
+  },
+})
