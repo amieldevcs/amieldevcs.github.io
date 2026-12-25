@@ -1,7 +1,7 @@
 {
   "version": "0.2",
   "language": "en",
-  "words": ["amiel", "amieldevcs", "nuxt", "nuxtjs"],
+  "words": ["amiel", "amieldevcs", "nuxt", "nuxtjs", "nvmrc"],
   "ignorePaths": [
     ".git",
     ".nuxt",
